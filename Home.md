@@ -429,13 +429,10 @@ Lista de deseos del usuario.
    - Email válido
    - Contraseña segura
    - Teléfono (opcional)
-3. Acepta términos y condiciones
-4. El sistema:
+3. El sistema:
    - Valida los datos
    - Crea cuenta inactiva
-   - Envía email de verificación
-5. Usuario verifica su email
-6. Cuenta se activa
+4. Cuenta se activa
 
 **Flujos Alternativos**:
 - Email ya registrado: Sugerir recuperar contraseña
@@ -451,7 +448,6 @@ Lista de deseos del usuario.
 2. Introduce email y contraseña
 3. El sistema:
    - Verifica credenciales
-   - Genera token de sesión
    - Registra acceso
 4. Usuario es redirigido a su cuenta
 
@@ -498,6 +494,77 @@ Lista de deseos del usuario.
 - Intento de eliminar producto con pedidos: Archivar en lugar de borrar
 
 ---
+
+### 5. Consultar Top Productos Deseados (Admin)
+**Actor**: Administrador  
+**Precondición**: Usuario con rol administrador logado  
+**Flujo Normal**:
+1. Accede al panel de administración
+2. Selecciona el botón "Top productos deseados"
+3. El sistema:
+   - Consulta la base de datos
+   - Ordena productos por frecuencia en wishlists
+   - Muestra vista paginada con:
+     - ID
+     - Nombre
+     - Veces añadido a wishlists
+
+**Flujos Alternativos**:
+- Sin datos disponibles: Mostrar mensaje "No hay suficientes datos"
+- Error en consulta: Mostrar log de errores (solo admin)
+
+---
+
+### 6. Ver Historial de Pedidos (Admin)
+**Actor**: Usuario con rol administrador logado  
+**Flujo Normal**:
+1. Administrador accede a "Orders and Invoices"
+2. El sistema muestra:
+   - Listado de pedidos
+   - Por cada pedido:
+     - Producto asociado
+     - Cantidad
+     - Precio total
+     - Estado
+     - Direccion
+4. Al seleccionar un pedido:
+   - Muestra detalle completo:
+     - Fecha de Emisión
+     - Porcentaje de Impuestos
+     - Monto Total
+
+**Flujos Especiales**:
+- Pedido en proceso: Mostrar tiempo estimado de entrega
+- Pedido cancelado: Mostrar motivo (si aplica)
+
+---
+
+### 7. Gestión CRUD de Usuarios (Admin)
+**Actor**: Administrador  
+**Precondición**: Usuario con rol administrador logado  
+**Flujo Normal**:
+
+**Crear Usuario**:
+1. Selecciona "Añadir usuario" en panel admin
+2. Completa formulario con:
+   - Datos obligatorios (email, nombre, contraseña temporal)
+   - Datos opcionales (teléfono, imagen)
+3. Sistema verifica los datos y registra al usuario
+
+**Leer Usuarios**:
+1. Accede a listado de usuarios
+
+**Actualizar Usuario**:
+1. Selecciona usuario a editar
+2. Modifica campos editables:
+   - Datos personales
+3. Sistema registra cambios
+
+**Eliminar Usuario**:
+1. Selecciona opción "Eliminar"
+2. Sistema:
+   - Realiza borrado escalado
+   - Conserva datos asociados a pedidos
 
 ## 🎨 Mockups y Prototipos
 - Bocetos iniciales (papel o digitales)
