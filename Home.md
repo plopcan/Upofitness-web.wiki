@@ -566,6 +566,22 @@ Lista de deseos del usuario.
    - Realiza borrado escalado
    - Conserva datos asociados a pedidos
 
+---
+
+### 8. Filtrar Productos
+**Actor**: Usuario registrado y logado  
+**Flujo Normal**:
+1. Usuario accede a "Products"
+2. El sistema muestra:
+   - Formulario filtración de productos por categoría
+   - Listado de Productos
+4. Al seleccionar un filtro el sistema tomara solo los productos que cumplan el filtro
+
+**Flujos Alternativos**:
+- No hay productos e dicha categoría: el sistema lo notifica
+
+---
+
 ## 🎨 Mockups y Prototipos
 - Bocetos iniciales (papel o digitales)
 - Mockups de pantallas usando Bootstrap 5
