@@ -582,19 +582,53 @@ Lista de deseos del usuario.
 
 ---
 
-## 🎨 Mockups y Prototipos
+## 🎨 Mockups y Vitas preliminares
 - Bocetos iniciales (papel o digitales)
-- Mockups de pantallas usando Bootstrap 5
-- Cambios y mejoras sobre plantillas base
-
-## 💻 Diseño de la Interfaz y Estilo
-- Uso del color asignado y su justificación (psicología del color)
-- Personalización de elementos y plantillas
 
 ## 📂 Sistema de Control de Versiones
-- Descripción del uso de Git y GitHub en el proyecto
-- Enlace a la release final pública
-- Estrategia de ramas utilizada (main, develop, feature)
+
+### 🛠️ Uso de GitHub y GitHub Desktop
+Hemos utilizado **GitHub** como plataforma de alojamiento, mediante el siguiente flujo de trabajo:
+
+- **Repositorio centralizado** en GitHub para todo el equipo
+- **GitHub Desktop** como cliente gráfico principal para:
+  - Subir cambios al repositorio
+  - Resolver conflictos
+  - Gestionar commits
+- **Tablero Projects** de GitHub para:
+  - Organización mediante Kanban (To Do, In Progress, Done)
+  - Creación de issues para cada funcionalidad/error
+  - Asignación de tareas a miembros del equipo
+  - Seguimiento de hitos
+- **Commits descriptivos** siguiendo el formato: [Titulo del commit] + [enlace al commit]
+
+### 🌿 Estrategia de Ramas
+Se ha optado por un modelo simplificado de ramificación:
+
+- **Rama principal (`main`)**:
+- Única rama de desarrollo
+- Todos los commits se realizan directamente sobre ella
+- Cada push requiere:
+  - Revisión previa del código
+  - Verificación de que no rompe funcionalidades existentes
+- **Tags/releases**:
+- Commits del proyecto se marcan con tags
+- Versiones estables generan releases en GitHub
+
+**Razones para esta estrategia**:
+- Equipo pequeño (3 desarrolladores)
+- Desarrollo ágil con iteraciones rápidas
+- Facilidad para mantener consistencia en el código base
+- Proyecto con alcance definido y plazo limitado
+
+### Buenas Prácticas Implementadas
+1. Commits atómicos (pocos cambio por commit)
+2. Mensajes de commit claros con su descripción asociada
+3. Push diario cada pocos días para evitar pérdidas
+4. Uso de .gitignore para archivos innecesarios
+5. Protección de la rama main:
+ - Requiere revisión para merges
+ - Checks obligatorios
 
 ## 📋 Decisiones de Diseño
 - Justificación de decisiones importantes de:
