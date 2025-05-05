@@ -632,15 +632,24 @@ Se ha optado por un modelo simplificado de ramificación:
 
 ## 📋 Decisiones de Diseño
 - Justificación de decisiones importantes de:
-  - Arquitectura
-  - Bases de datos
-  - Diseño de interfaz
-  - Funcionalidades
+  - Arquitectura: Hemos seguido las convenciones de Laravel con estructura MVC estándar, 
+    usando Eloquent ORM para modelos, rutas RESTful y autenticación integrada. Aplicamos inyección de dependencias, 
+    service providers para funcionalidades complejas y políticas de autorización para control de acceso.
+  - Bases de datos: tras múltiples ensayos y errores y correcciones por parte de la profesora, 
+    se ha logrado desarrollar el diagrama UML de la aplicación. 
+  - Diseño de interfaz: se ha mantenido el diseño establecido con el color base acordado, haciendo
+    uso de Bootstrap5 y Vite para una mejor estética.
+  - Funcionalidades: se ha ido iterando según la lógica de negocio de una aplicación web orientada
+    a una tienda web intentando desarrollar siempre funcionalidades y vistas orientadas a este
+    tipo de páginas. 
 
 ## 📅 Planificación y Gestión del Proyecto
-- División de tareas entre integrantes
-- Cronograma o tabla de avances
+- División de tareas entre integrantes: se han realizado reuniones semanales para la división de responsabilidades entre
+  los integrantes, resolución de dudas y toma de decisiones sobre las medidas correctivas necesarias.
+- Cronograma o tabla de avances: se puede ver el avance del proyecto a través del enlace en el repositorio relativo a los commits.
 
 ## ✅ Conclusiones
-- Valoración del trabajo en equipo
-- Dificultades y soluciones aplicadas
+- Valoración del trabajo en equipo: gracias a una correcta división del trabajo, se ha conseguido un gran desarrollo y evolución
+  del proyecto y de las aptitudes técnicas y académicas de los integrantes. 
+- Dificultades y soluciones aplicadas: Los principales retos fueron la gestión de relaciones complejas en la base de datos y la sincronización del 
+  equipo. Para los cuellos de botella en el rendimiento, optimizamos consultas con Eloquent y cacheamos resultados frecuentes. La implementación del framework de Fortify también tuvo una curva de aprendizaje elevada al principio hasta múltiples pruebas y experimentación.
