@@ -584,6 +584,58 @@ Lista de deseos del usuario.
 
 ---
 
+### 9. Gestión CRUD de Descuentos (Admin)
+**Crear**:
+1. Click en "Crear Nuevo descuento"
+2. Completa formulario con:
+   - Producto asociado
+   - Porcentaje (5-100%)
+   - Fecha de expiración
+3. Se crea el descuento y el sistema lo comunica
+
+**Leer**:
+ 1. Click en "Descuentos Productos"
+ 2. Se muestra el listado de todos los descuentos
+
+**Actualizar**:
+1. Click en "Editar"
+2. Completa formulario con:
+   - Producto asociado
+   - Porcentaje (5-100%)
+   - Fecha de expiración
+3. Se actualiza el descuento y el sistema lo comunica
+
+**Eliminar**:
+1. Click en "Eliminar"
+2. El sistema pide confirmación
+3. El usuario confirma la operación y el descuento queda eliminado del sistema
+
+### 10. Gestión CRUD para Categorías (Admin)
+**Crear**:
+1. Click en "Crear categoría"
+2. Define:
+   - Nombre 
+   - Descripción
+3. Click en "Crear"
+4. La categoría se crea
+
+**Leer**:
+1. Click en "Categorías"
+2. Se muestra el listado de todas las categorías
+
+**Actualizar**:
+1. Click en "Actualizar"
+2. Completa formulario con:
+   - Nombre 
+   - Descripción
+3. Se actualiza la categoría y el sistema lo comunica
+
+**Eliminar**:
+1. Click en "Eliminar"
+2. El sistema pide confirmación
+3. El usuario confirma la operación y la categoría queda eliminada del sistema
+
+
 ## 🎨 Mockups y Vitas preliminares
 ###Bocetos iniciales: 
  Se muestran algunos bocetos inciales de la aplicación. Se debe tener en cuenta que dichos diseños seguirán
