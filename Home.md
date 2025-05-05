@@ -553,6 +553,8 @@ Lista de deseos del usuario.
 
 **Leer Usuarios**:
 1. Accede a listado de usuarios
+2. Selecciona a un usuario
+3. Se visualizan los datos del usuario
 
 **Actualizar Usuario**:
 1. Selecciona usuario a editar
