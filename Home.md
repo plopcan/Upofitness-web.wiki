@@ -583,7 +583,23 @@ Lista de deseos del usuario.
 ---
 
 ## 🎨 Mockups y Vitas preliminares
-- Bocetos iniciales (papel o digitales)
+###Bocetos iniciales: 
+ Se muestran algunos bocetos inciales de la aplicación. Se debe tener en cuenta que dichos diseños seguirán
+ adaptándose hasta la release final. 
+ - Landing Page:
+![image](https://github.com/user-attachments/assets/a0b88f75-e759-469d-b945-4d52b9e09ba3)
+ - Login del usuario: 
+![image](https://github.com/user-attachments/assets/1c93ea0b-bcbc-4afa-a06b-2a48012b3e60)
+ - Carrito: 
+![image](https://github.com/user-attachments/assets/473f8611-7a43-413e-b3f7-c94a43e7f469)
+ - Editar usuario:
+![image](https://github.com/user-attachments/assets/e050703f-26ba-4d95-bb32-f2084a54922d)
+ - Vista de productos: 
+![image](https://github.com/user-attachments/assets/bb7894c0-206c-4de0-b027-3dda87fd736f)
+ - Wishlist: 
+![image](https://github.com/user-attachments/assets/9317b8e2-0290-48d7-8af9-b9c40fa935c4)
+ - Gestión de usuarios: 
+![image](https://github.com/user-attachments/assets/14eac06d-d01c-4e7f-a0c2-b3274a1f0445)
 
 ## 📂 Sistema de Control de Versiones
 
