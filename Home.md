@@ -723,3 +723,12 @@ Se ha optado por un modelo simplificado de ramificación:
   del proyecto y de las aptitudes técnicas y académicas de los integrantes. 
 - Dificultades y soluciones aplicadas: Los principales retos fueron la gestión de relaciones complejas en la base de datos y la sincronización del 
   equipo. Para los cuellos de botella en el rendimiento, optimizamos consultas con Eloquent y cacheamos resultados frecuentes. La implementación del framework de Fortify también tuvo una curva de aprendizaje elevada al principio hasta múltiples pruebas y experimentación.
+
+## ✨ Extras
+- Docker: Se ha llevado a cabo la dockersificación de la aplicación al completo por docker en una rama alternativa (docker).
+- Despliegue en un servidor externo: Se ha llevado a cabo el despliegue de la aplicación en un servidor externo. 
+- Mejoras estéticas: Se han llevado a cabo mejoras significativas con respecto a la landing, así como el resto de páginas de la aplicación para el 
+  desarrollo de una interfaz más amigable para futuros usuarios.
+- MongoDB: Se ha desarrollado un sistema de valoraciones como funcionalidad adicional usando MongoDB, implementado en una rama independiente a la 
+  principal (mongo).
+- Pruebas con PHPUnit: Se ha usado el entorno de PHPUnit para el desarrollo de pruebas unitarias de la aplicación.
