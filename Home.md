@@ -637,7 +637,7 @@ Lista de deseos del usuario.
 
 
 ## 🎨 Mockups y Vitas preliminares
-###Bocetos iniciales: 
+### Bocetos iniciales: 
  Se muestran algunos bocetos inciales de la aplicación. Se debe tener en cuenta que dichos diseños seguirán
  adaptándose hasta la release final. 
  - Landing Page:
@@ -727,8 +727,24 @@ Se ha optado por un modelo simplificado de ramificación:
 ## ✨ Extras
 - Docker: Se ha llevado a cabo la dockersificación de la aplicación al completo por docker en una rama alternativa (docker).
 - Despliegue en un servidor externo: Se ha llevado a cabo el despliegue de la aplicación en un servidor externo. 
-- Mejoras estéticas: Se han llevado a cabo mejoras significativas con respecto a la landing, así como el resto de páginas de la aplicación para el 
-  desarrollo de una interfaz más amigable para futuros usuarios.
 - MongoDB: Se ha desarrollado un sistema de valoraciones como funcionalidad adicional usando MongoDB, implementado en una rama independiente a la 
   principal (mongo).
 - Pruebas con PHPUnit: Se ha usado el entorno de PHPUnit para el desarrollo de pruebas unitarias de la aplicación.
+- Mejoras estéticas: Se han llevado a cabo mejoras significativas con respecto a la landing, así como el resto de páginas de la aplicación para el 
+  desarrollo de una interfaz más amigable para futuros usuarios.
+
+A continuación se muestran algunas de las mejoras implementadas en la página con respecto a los bocetos iniciales:
+ - Landing Page:
+![image](https://github.com/user-attachments/assets/bc7632c4-7f8b-4f45-b8d1-c20b53de8d02)
+ - Login del usuario:
+![image](https://github.com/user-attachments/assets/f2f63d8c-af9a-46a6-85f4-781be608f3f8)
+ - Carrito:
+![image](https://github.com/user-attachments/assets/927108c3-6b20-45c5-b10d-83c444388d30)
+ - Editar usuario:
+![image](https://github.com/user-attachments/assets/754661ad-08a4-4c8f-9c2a-9f757c15989f)
+ - Vista de productos:
+![image](https://github.com/user-attachments/assets/7bd9317d-5458-4f5d-ae68-210edce3b111)
+ - Wishlist:
+![image](https://github.com/user-attachments/assets/8705725b-4d04-422d-9efe-6a5523b0737c)
+ - Gestión de usuarios:
+![image](https://github.com/user-attachments/assets/e25d8bd1-875d-4031-9a7c-9465be47f022)
