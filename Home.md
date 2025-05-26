@@ -726,7 +726,7 @@ Se ha optado por un modelo simplificado de ramificación:
 
 ## ✨ Extras
 - Docker: Se ha llevado a cabo la dockersificación de la aplicación al completo por docker en una rama alternativa (docker).
-- Despliegue en un servidor externo: Se ha llevado a cabo el despliegue de la aplicación en un servidor externo. 
+- Despliegue en un servidor externo: Se ha llevado a cabo el despliegue de la aplicación en un servidor externo, usando Digital Ocean. Para ello hemos desplegado un droplet (máquina virtual) con una infraestructura LAMP (Linux, Apache, MySQL y PHP), la cual nos ha permitido desplegar la aplicación en un servidor de dicha compañia, y acceder a el remotamente por su ip pública.
 - MongoDB: Se ha desarrollado un sistema de valoraciones como funcionalidad adicional usando MongoDB, implementado en una rama independiente a la 
   principal (mongo).
 - Pruebas con PHPUnit: Se ha usado el entorno de PHPUnit para el desarrollo de pruebas unitarias de la aplicación.
